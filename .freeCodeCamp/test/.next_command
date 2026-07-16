@@ -41,3 +41,4 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 cho hello PostgreSQL
 cho hello PostgreSQL
 echo hello PostgreSQL
+psql --username=freecodecamp --dbname=postgres
